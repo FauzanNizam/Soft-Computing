@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-witdh,initial-scale=1" />
+    <title>SOFT COMPUTING</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    
+    <nav
+      class="bg-pink-950 after:pointer-events-none after:absolute after:inset-x-0 after:bottom-0 after:h-px after:bg-white/10"
+    >
+      <div class="w-full px-4">
+        <div class="flex h-16 items-center justify-between">
+          <!-- Tombol hamburger (muncul hanya di mobile) -->
+          <div class="flex items-center sm:hidden">
+            <button
+              type="button"
+              command="--toggle"
+              commandfor="mobile-menu"
+              class="inline-flex items-center justify-center rounded-md p-2 text-gray-300 hover:bg-white/5 hover:text-white focus:outline-2 focus:outline-offset-2 focus:outline-white"
+            >
+              <span class="sr-only">Open main menu</span>
+              <!-- Icon garis tiga -->
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                aria-hidden="true"
+                class="size-6"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
+                />
+              </svg>
+            </button>
+          </div>
+
+          <!-- Menu utama -->
+          <div class="hidden sm:flex space-x-4">
+            <a
+              href="#"
+              aria-current="page"
+              class="rounded-md bg-gray-950/50 px-3 py-2 text-sm font-medium text-white"
+              >Dashboard</a
+            >
+            <a
+              href="#"
+              class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white"
+              >Tugas 1</a
+            >
+            <a
+              href="#"
+              class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white"
+              >Construction</a
+            >
+            <a
+              href="#"
+              class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white"
+              >Construction</a
+            >
+          </div>
+
+          <!-- Profile dropdown di kanan -->
+          <div class="flex items-center">
+            <el-dropdown class="relative ml-3">
+              <el-menu
+                anchor="bottom end"
+                popover
+                class="w-48 origin-top-right rounded-md bg-gray-800 py-1 outline -outline-offset-1 outline-white/10 transition transition-discrete [--anchor-gap:--spacing(2)] data-closed:scale-95 data-closed:transform data-closed:opacity-0 data-enter:duration-100 data-enter:ease-out data-leave:duration-75 data-leave:ease-in"
+              >
+                <a
+                  href="#"
+                  class="block px-4 py-2 text-sm text-gray-300 focus:bg-white/5 focus:outline-hidden"
+                  >Your profile</a
+                >
+                <a
+                  href="#"
+                  class="block px-4 py-2 text-sm text-gray-300 focus:bg-white/5 focus:outline-hidden"
+                  >Settings</a
+                >
+                <a
+                  href="#"
+                  class="block px-4 py-2 text-sm text-gray-300 focus:bg-white/5 focus:outline-hidden"
+                  >Sign out</a
+                >
+              </el-menu>
+            </el-dropdown>
+          </div>
+        </div>
+      </div>
+
+      <!-- Menu mobile dropdown -->
+      <el-disclosure id="mobile-menu" hidden class="block sm:hidden">
+        <div class="space-y-1 px-2 pt-2 pb-3">
+          <a
+            href="#"
+            aria-current="page"
+            class="block rounded-md bg-gray-950/50 px-3 py-2 text-base font-medium text-white"
+            >Dashboard</a
+          >
+          <a
+            href="#"
+            class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white"
+            >Team</a
+          >
+          <a
+            href="#"
+            class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white"
+            >Projects</a
+          >
+          <a
+            href="#"
+            class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white"
+            >Calendar</a
+          >
+        </div>
+      </el-disclosure>
+    </nav>
+
+    <section>
+      <h1 class="text-center text-xl">
+        <b
+          >Pengertian, Kelebihan, Kekurangan Fuzzy Logic, ANN, dan Algoritma
+          Genetika</b
+        >
+      </h1>
+      <hr />
+    </section>
+
+    <main>
+      <section class="flex flex-col items-center my-8">
+        <!-- FUZZY -->
+        <section>
+          <h2 class="text-lg font-bold w-[45rem] text-left mb-2">
+            1. Fuzzy Logic (Logika Fuzzy)
+          </h2>
+
+          <div class="flex justify-center my-8">
+            <div
+              class="w-180 h-32 bg-pink-950 text-white flex items-center justify-center rounded-lg shadow-lg text-lg font-semibold p-4"
+            >
+              <p class="text-center">
+                Fuzzy Logic adalah metode komputasi yang meniru cara manusia
+                mengambil keputusan berdasarkan data yang<b
+                  >tidak pasti, samar, atau ambigu.</b
+                >
+              </p>
+            </div>
+          </div>
+
+          <div class="flex justify-center my-8">
+            <table
+              class="border-collapse border border-gray-400 bg-pink-950 text-white w-[45rem] rounded-lg shadow-lg"
+            >
+              <thead>
+                <tr class="bg-pink-800">
+                  <th
+                    class="border border-gray-300 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Kelebihan
+                  </th>
+                  <th
+                    class="border border-gray-300 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Kekurangan
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="bg-pink-900">
+                <tr>
+                  <td
+                    class="border border-gray-400 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Dapat menangani data yang tidak pasti dan samar.
+                  </td>
+                  <td
+                    class="border border-gray-400 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Membutuhkan penentuan fungsi keanggotaan yang tepat, yang
+                    kadang subjektif.
+                  </td>
+                </tr>
+                <tr>
+                  <td
+                    class="border border-gray-400 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Mudah dipahami karena menyerupai logika manusia.
+                  </td>
+                  <td
+                    class="border border-gray-400 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Tidak cocok untuk sistem yang sangat kompleks tanpa bantuan
+                    metode lain.
+                  </td>
+                </tr>
+                <tr>
+                  <td
+                    class="border border-gray-400 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Implementasinya sederhana dan cepat.
+                  </td>
+                  <td
+                    class="border border-gray-400 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Akurasi hasil sangat tergantung pada aturan fuzzy yang
+                    dibuat.
+                  </td>
+                </tr>
+                <tr>
+                  <td
+                    class="border border-gray-400 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Dapat digabungkan dengan metode lain (misalnya ANN atau GA).
+                  </td>
+                  <td
+                    class="border border-gray-400 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Tidak memiliki kemampuan pembelajaran otomatis.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- ANN -->
+        <section>
+          <h2 class="text-lg font-bold w-[45rem] text-left mb-2">
+            2. Artificial Neural Network (ANN)
+          </h2>
+
+          <div class="flex justify-center my-8">
+            <div
+              class="w-180 h-32 bg-pink-950 text-white flex items-center justify-center rounded-lg shadow-lg text-lg font-semibold p-4"
+            >
+              <p class="text-center">
+                Artificial Neural Network (Jaringan Saraf Tiruan) adalah model
+                komputasi yang <b>meniru cara kerja otak manusia</b> dalam
+                memproses informasi.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex justify-center my-8">
+            <table
+              class="border-collapse border border-gray-400 bg-pink-950 text-white w-[45rem] rounded-lg shadow-lg"
+            >
+              <thead>
+                <tr class="bg-pink-800">
+                  <th
+                    class="border border-gray-300 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Kelebihan
+                  </th>
+                  <th
+                    class="border border-gray-300 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Kekurangan
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="bg-pink-900">
+                <tr>
+                  <td
+                    class="border border-gray-400 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Mampu belajar dari data dan memperbaiki diri (adaptif).
+                  </td>
+                  <td
+                    class="border border-gray-400 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Membutuhkan data latih dalam jumlah besar.
+                  </td>
+                </tr>
+                <tr>
+                  <td
+                    class="border border-gray-400 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Mampu mengenali pola yang kompleks dan nonlinear.
+                  </td>
+                  <td
+                    class="border border-gray-400 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Proses pelatihan memakan waktu lama dan butuh sumber daya
+                    besar.
+                  </td>
+                </tr>
+                <tr>
+                  <td
+                    class="border border-gray-400 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Dapat digunakan untuk berbagai bidang seperti prediksi,
+                    klasifikasi, dan pengenalan citra.
+                  </td>
+                  <td
+                    class="border border-gray-400 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Sulit untuk dijelaskan secara interpretatif (black box).
+                  </td>
+                </tr>
+                <tr>
+                  <td
+                    class="border border-gray-400 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Tahan terhadap noise (gangguan) pada data.
+                  </td>
+                  <td
+                    class="border border-gray-400 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Rentan terhadap overfitting jika tidak diatur dengan baik.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- AG -->
+        <section>
+          <h2 class="text-lg font-bold w-[45rem] text-left mb-2">
+            3. Algoritma Genetika (Genetic Algorithm / GA)
+          </h2>
+
+          <div class="flex justify-center my-8">
+            <div
+              class="w-180 h-32 bg-pink-950 text-white flex items-center justify-center rounded-lg shadow-lg text-lg font-semibold p-4"
+            >
+              <p class="text-center">
+                Algoritma Genetika adalah metode optimasi dan pencarian solusi
+                yang terinspirasi dari mekanisme<b>evolusi biologis</b> —
+                seperti seleksi alam, crossover (perkawinan silang), dan mutasi.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex justify-center my-8">
+            <table
+              class="border-collapse border border-gray-400 bg-pink-950 text-white w-[45rem] rounded-lg shadow-lg"
+            >
+              <thead>
+                <tr class="bg-pink-800">
+                  <th
+                    class="border border-gray-300 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Kelebihan
+                  </th>
+                  <th
+                    class="border border-gray-300 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Kekurangan
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="bg-pink-900">
+                <tr>
+                  <td
+                    class="border border-gray-400 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Mampu menemukan solusi optimal global (tidak mudah terjebak
+                    di solusi lokal).
+                  </td>
+                  <td
+                    class="border border-gray-400 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Membutuhkan waktu komputasi yang cukup lama
+                  </td>
+                </tr>
+                <tr>
+                  <td
+                    class="border border-gray-400 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Dapat diterapkan pada berbagai jenis masalah optimasi.
+                  </td>
+                  <td
+                    class="border border-gray-400 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Parameter seperti probabilitas crossover dan mutasi harus
+                    ditentukan dengan hati-hati.
+                  </td>
+                </tr>
+                <tr>
+                  <td
+                    class="border border-gray-400 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Tidak membutuhkan turunan atau bentuk fungsi matematis
+                    tertentu.
+                  </td>
+                  <td
+                    class="border border-gray-400 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Hasil tidak selalu konsisten (bersifat probabilistik).
+                  </td>
+                </tr>
+                <tr>
+                  <td
+                    class="border border-gray-400 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Dapat digabung dengan metode lain seperti ANN dan Fuzzy.
+                  </td>
+                  <td
+                    class="border border-gray-400 px-4 py-2 whitespace-normal break-words"
+                  >
+                    Performa menurun pada masalah dengan ruang pencarian yang
+                    sangat besar tanpa penyesuaian.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
